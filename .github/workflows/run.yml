@@ -1,0 +1,53 @@
+name: Investment Analyst Agent v3
+
+on:
+  workflow_dispatch:          # the "Run workflow" button
+  schedule:
+    - cron: "17 12 * * 1-5"   # weekdays ~7:17am New York in winter (8:17am in summer); times are UTC
+
+permissions:
+  contents: write             # to save data/runs.csv back to the repo
+  pages: write                # to publish the brief/dashboard
+  id-token: write
+
+concurrency:
+  group: analyst-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run the agent
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python agent.py
+
+      - name: Save the run
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/runs.csv
+          git commit -m "Save run $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to save"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
