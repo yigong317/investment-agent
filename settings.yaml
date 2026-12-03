@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────
+#  Your Settings — edit this file on GitHub to change the agent.
+#  (Click the file, then the pencil icon, then "Commit changes".)
+# ─────────────────────────────────────────────────────────────
+
+# The thesis the agent reads for every shortlisted company.
+# Broadened from the AI-only thesis, since the universe now covers four industries.
+thesis: >
+  I invest in companies with durable competitive advantages that can compound
+  earnings over the next five years: AI and semiconductor leaders riding data-center
+  demand, pharma companies with strong drug pipelines, disciplined energy producers,
+  and REITs that own scarce, high-demand real estate. I want growth that is not
+  already fully priced in.
+
+# Your universe, grouped by industry. The grouping lets the screen use an
+# industry median EV/EBIT. Use US companies that file a 10-K with the SEC.
+# >>> CHECK THESE: only LLY, MRK, NVDA, XOM and PLD came from your v3 notes;
+#     the rest are placeholders. Replace them with your 24 tickers. <<<
+universe:
+  Pharma:    [LLY, MRK, ABBV, JNJ, PFE, BMY]
+  Deep Tech: [NVDA, MSFT, GOOGL, AMD, AVGO, META]
+  Energy:    [XOM, CVX, COP, EOG, SLB, OXY]
+  REITs:     [PLD, AMT, EQIX, O, SPG, PSA]
+
+# How many top-ranked companies go on to the Claude agent.
+shortlistSize: 6
+
+# Model assumptions
+horizonYears: 5            # years until the exit
+growthCap: [-0.10, 0.30]   # growth limits (screen and agent)
+multipleCap: [8, 35]       # EV/EBIT exit multiple limits (screen and agent)
+
+# The call, based on the expected annual return
+buyAbove: 0.15             # 15%+ a year  -> "Buy"
+avoidBelow: 0.05           # under 5%     -> "Avoid"; in between -> "Hold"
+
+# Claude model the agent uses
+claudeModel: claude-sonnet-5-5
+newsPerCompany: 8          # Google News headlines given to the agent
