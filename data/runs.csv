@@ -95,3 +95,27 @@ runDate,runId,ticker,industry,screenReturn,agentGrowth,agentMultiple,annualRetur
 2026-12-07,2026-12-08T02:14:37Z,O,REITs,,,,,Data missing
 2026-12-07,2026-12-08T02:14:37Z,SPG,REITs,,,,,Data missing
 2026-12-07,2026-12-08T02:14:37Z,PSA,REITs,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,NVDA,Deep Tech,0.4017,0.17,22.0,0.1494,Hold
+2026-12-08,2026-12-08T23:37:42Z,AMD,Deep Tech,-0.0664,0.3,30.0,-0.0943,Avoid
+2026-12-08,2026-12-08T23:37:42Z,LLY,Pharma,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,MRK,Pharma,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,ABBV,Pharma,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,JNJ,Pharma,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,PFE,Pharma,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,BMY,Pharma,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,MSFT,Deep Tech,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,GOOGL,Deep Tech,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,AVGO,Deep Tech,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,META,Deep Tech,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,XOM,Energy,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,CVX,Energy,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,COP,Energy,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,EOG,Energy,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,SLB,Energy,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,OXY,Energy,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,PLD,REITs,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,AMT,REITs,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,EQIX,REITs,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,O,REITs,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,SPG,REITs,,,,,Data missing
+2026-12-08,2026-12-08T23:37:42Z,PSA,REITs,,,,,Data missing
